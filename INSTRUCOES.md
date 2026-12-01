@@ -27,7 +27,7 @@ npm install remotion @remotion/cli @remotion/transitions @remotion/google-fonts 
 
 ### Estrutura de arquivos
 ```
-remotion-test/
+arckhe-remotion-test/
 ├── src/
 │   ├── index.ts              # registerRoot (entry point)
 │   ├── Root.tsx               # Compositions registradas
