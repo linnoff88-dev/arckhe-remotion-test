@@ -1,6 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
-import { CARCKHÉticVideo } from "./CARCKHÉticVideo";
+import { CinematicVideo } from "./CinematicVideo";
 import { GreciaVideo } from "./GreciaVideo";
 import { ColaFreshVideo } from "./ColaFreshVideo";
 import { ColaCommercial } from "./ColaCommercial";
@@ -10,8 +10,8 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="CARCKHÉticVideo"
-        component={CARCKHÉticVideo}
+        id="CinematicVideo"
+        component={CinematicVideo}
         durationInFrames={375}
         fps={30}
         width={1920}
