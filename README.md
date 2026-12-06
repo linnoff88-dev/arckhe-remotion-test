@@ -1,10 +1,10 @@
-[![arckhe-remotion-test — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-remotion-test/)
+[![arckhe-remotion-test — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-remotion-test/guia/)
 
 # arckhe-remotion-test — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-remotion-test/
+**URL:** https://linnoff88-dev.github.io/arckhe-remotion-test/guia/
 
 ## Estrutura
 
@@ -16,7 +16,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-remotion-test/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-remotion-test/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-remotion-test)
 
 ---
